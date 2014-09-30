@@ -1,0 +1,17 @@
+Although we are dealing with old code, it doesn't mean we should aimlessly work our way into it. A few tips programming for the Open Notrium project are shown below.
+
+## C++11
+
+Modern C++ development can make coding more efficient, simple and less dependent on third-party libraries. On the other hand, a few compilers are some steps behind on implementing the full specifications. Therefore, it is proposed that we only use the features of C++11 that are available on both [GCC 4.8](https://gcc.gnu.org/projects/cxx0x.html) and [Visual Studio 2013](http://msdn.microsoft.com/en-us/library/hh567368.aspx). Therefore, here's a part of what we can use in Open Notrium:
+
+* The **auto** keyword;
+* **nullptr**;
+* **static_assert**;
+* Initializer lists;
+* **long long** type (at least 64-bits in size);
+* Rvalue references (`&&`, used for holding expiring objects);
+* Strongly typed enums (`enum class`);
+* Lambdas;
+* Variadic templates;
+* Alias templates (with the `using` keyword to create template-compatible aliases);
+* Defaulted and deleted functions.
