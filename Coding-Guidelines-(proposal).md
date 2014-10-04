@@ -1,4 +1,4 @@
-Although we are dealing with old code, it doesn't mean we should aimlessly work our way into it. A few tips programming for the Open Notrium project are shown below.
+Although we are dealing with old code, it doesn't mean we should aimlessly work our way into it. A few tips on programming for the Open Notrium project are shown below.
 
 ## C++11
 
