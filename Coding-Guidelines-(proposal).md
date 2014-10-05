@@ -4,7 +4,7 @@ Although we are dealing with old code, it doesn't mean we should aimlessly work 
 
 Modern C++ development can make coding more efficient, simple and less dependent on third-party libraries. On the other hand, a few compilers are some steps behind on implementing the full specifications. Therefore, it is proposed that we only use the features of C++11 that are available on both [GCC 4.8](https://gcc.gnu.org/projects/cxx0x.html) and [Visual Studio 2013](http://msdn.microsoft.com/en-us/library/hh567368.aspx). Here's a part of what we can use in Open Notrium:
 
-* The **auto** keyword;
+* The **auto** keyword for variable type inference;
 * **nullptr**;
 * **static_assert**;
 * Initializer lists;
