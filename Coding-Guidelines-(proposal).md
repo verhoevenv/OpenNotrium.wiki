@@ -10,7 +10,7 @@ Modern C++ development can make coding more efficient, simple and less dependent
 * Initializer lists;
 * **long long** type (at least 64-bits in size);
 * Rvalue references (`&&`, used for holding expiring objects);
-* Strongly typed enums (`enum class`);
+* Scoped enums (`enum class`);
 * Lambdas;
 * Variadic templates;
 * Alias templates (with the `using` keyword to create template-compatible aliases);
