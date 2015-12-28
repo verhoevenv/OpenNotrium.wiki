@@ -11,4 +11,4 @@ This page aims to outline the differences between the Special Surprise Edition o
 - When the player dies in the Steam edition, the current music stops and a game over tune plays over the backdrop. The theme was originally used in Driftmoon under the name "Game Over Cue (FINAL)".
       - Playing the same Default mod in OpenNotrium does not seem to reproduce the effect, therefore this may have been hardcoded.
 
-- The Steam version is also claimed to contain a surprise. One can obtain this surprise in OpenNotrium by using the other Default mod.
+- The Steam version is also claimed to contain a surprise. One can obtain this surprise in OpenNotrium by using the same Default mod.
