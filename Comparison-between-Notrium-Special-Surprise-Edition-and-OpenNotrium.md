@@ -10,6 +10,8 @@ This page aims to outline the differences between the Special Surprise Edition o
 
 - With Steam integration, Notrium Special Surprise Edition supports saves on the cloud and [achievements](http://steamcommunity.com/stats/349100/achievements). There are no plans for trading cards or other Steam-related content.
 
+- The Steam version includes item combination hints when on the Wimp difficulty.
+
 - When the player dies in the Steam edition, the current music stops and a game over tune plays over the backdrop. The theme was originally used in Driftmoon under the name "Game Over Cue (FINAL)".
       - Playing the same Default mod in OpenNotrium does not seem to reproduce the effect, which suggests that this may have been hardcoded.
 
