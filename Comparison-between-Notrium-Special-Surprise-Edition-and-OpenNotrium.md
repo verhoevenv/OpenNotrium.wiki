@@ -2,7 +2,7 @@ This page aims to outline the differences between the Special Surprise Edition o
 
 |          | [Notrium Special Surprise Edition](http://www.instantkingdom.com/notrium/) | OpenNotrium |
 |----------|----------------------------------|-----------------------------|
-| Description | Latest official version of Notrium. | Open source version of Notrium |
+| Description | Official, commercial version of Notrium | Open source version of Notrium |
 | First Release | December 2015 | Open on GitHub since September 2014 |
 | Latest Version Number | 1.4.2 | Based on 1.3.4.1 |
 | Exclusive Features | Wide screen support, Steam integration (cloud saves and achievements), combination tips at the lowest difficulty, a surprise in the default mod | None yet!  |
