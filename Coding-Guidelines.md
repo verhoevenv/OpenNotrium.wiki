@@ -14,4 +14,4 @@ Modern C++ development can make coding more efficient, simple and less dependent
 * Lambdas;
 * Variadic templates;
 * Alias templates (with the `using` keyword to create template-compatible aliases);
-* Defaulted and deleted functions.
+* Defaulted, deleted and delegated functions (constructors and destructors).
