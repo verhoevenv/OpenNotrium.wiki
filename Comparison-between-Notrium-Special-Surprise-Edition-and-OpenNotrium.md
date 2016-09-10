@@ -1,6 +1,15 @@
 This page aims to outline the differences between the Special Surprise Edition of Notrium ([on Steam](http://store.steampowered.com/app/349100)) and OpenNotrium.
 
-- [Notrium Special Surprise Edition](http://www.instantkingdom.com/notrium/), or just Notrium Steam Edition, is the latest official version of Notrium. It was released in December 2015 and included a few new features and bug fixes, along with Steam integration. The latest version of this edition is 1.4.2. OpenNotrium was published before the special edition, and is based on version 1.3.4.1.
+|          | [Notrium Special Surprise Edition](http://www.instantkingdom.com/notrium/) | OpenNotrium |
+|----------|----------------------------------|-----------------------------|
+| Description | Latest official version of Notrium. | Open source version of Notrium |
+| First Release | December 2015 | Open on GitHub since September 2014 |
+| Latest Version Number | 1.4.2 | Based on 1.3.4.1 |
+| Exclusive Features | Wide screen support, Steam integration (cloud saves and achievements), combination tips at the lowest difficulty, a surprise in the default mod | None yet!  |
+| Engines | Grim 2D | SDL 2 |
+| Platforms | Windows only | Windows, Mac OS and Linux |
+
+Further notes:
 
 - Notrium mods are compatible with both versions, although it is unknown whether new effects/conditions were introduced to the Steam version's engine. Nevertheless, the Steam version's Default mod has been successfully tested over OpenNotrium without any issues.
 
