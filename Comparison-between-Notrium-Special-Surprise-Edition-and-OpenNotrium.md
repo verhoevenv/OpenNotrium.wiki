@@ -1,6 +1,6 @@
 This page aims to outline the differences between the Special Surprise Edition of Notrium ([on Steam](http://store.steampowered.com/app/349100)) and OpenNotrium.
 
-- [Notrium Special Surprise Edition](http://www.instantkingdom.com/notrium/), or just Notrium Steam Edition, is the latest official version of Notrium. It was released in December 2015 and included a few new features and bug fixes, along with Steam integration. OpenNotrium was published before the special edition, and is based on version 1.3.4.1.
+- [Notrium Special Surprise Edition](http://www.instantkingdom.com/notrium/), or just Notrium Steam Edition, is the latest official version of Notrium. It was released in December 2015 and included a few new features and bug fixes, along with Steam integration. The latest version of this edition is 1.4.2. OpenNotrium was published before the special edition, and is based on version 1.3.4.1.
 
 - Notrium mods are compatible with both versions, although it is unknown whether new effects/conditions were introduced to the Steam version's engine. Nevertheless, the Steam version's Default mod has been successfully tested over OpenNotrium without any issues.
 
