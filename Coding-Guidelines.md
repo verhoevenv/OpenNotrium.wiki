@@ -15,3 +15,7 @@ Modern C++ development can make coding more efficient, simple and less dependent
 * Variadic templates;
 * Alias templates (with the `using` keyword to create template-compatible aliases);
 * Defaulted, deleted and delegated functions (constructors and destructors).
+
+## C++ Core Guidelines
+
+When possible, refer to the official [C++ Core Guidelines](https://github.com/isocpp/CppCoreGuidelines) for additional guidance in new or refactored code.
