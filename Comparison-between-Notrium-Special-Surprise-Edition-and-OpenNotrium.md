@@ -4,7 +4,7 @@ This page aims to outline the differences between the Special Surprise Edition o
 |----------|----------------------------------|-----------------------------|
 | Description | Official, commercial version of Notrium | Open source version of Notrium |
 | First Release | December 2015 | Open on GitHub since September 2014 |
-| Latest Version Number | 1.4.2 | Based on 1.3.4.1 |
+| Latest Version Number | 1.4.2 | 0.1, Based on 1.3.4.1 |
 | Exclusive Features | Wide screen support, Steam integration (cloud saves and achievements), combination tips at the lowest difficulty, a surprise in the default mod | None yet!  |
 | Engines | Grim 2D | SDL 2 |
 | Platforms | Windows only | Windows, Mac OS and Linux |
